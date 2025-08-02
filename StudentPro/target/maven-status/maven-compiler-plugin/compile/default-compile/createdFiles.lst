@@ -1,0 +1,5 @@
+com\bunny\StudentPro\model\StudentInfo.class
+com\bunny\StudentPro\repo\StudentRepo.class
+com\bunny\StudentPro\StudentProApplication.class
+com\bunny\StudentPro\service\StudentService.class
+com\bunny\StudentPro\controller\StudentController.class
